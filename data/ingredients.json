@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "firma": "AgroNutri A.Ş.",
+    "versiyon": "1.0",
+    "para_birimi": "TRY",
+    "enerji_birimi": "MJ ME/kg",
+    "kaynaklar": [
+      "NRC 1994",
+      "Feedipedia 2023",
+      "TSÜAB Yem Fiyat Bülteni 2025"
+    ]
+  },
+  "ingredients": [
+    {
+      "id": "corn",
+      "name": "Mısır",
+      "aciklama": "Sarı mısır dane, ham — temel enerji kaynağı",
+      "cost_per_kg": 9.5,
+      "nutrients": {
+        "protein_pct": 8.5,
+        "energy_mj_per_kg": 14.2,
+        "fat_pct": 3.8,
+        "fiber_pct": 2.2,
+        "calcium_pct": 0.03,
+        "phosphorus_pct": 0.28
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.65
+    },
+    {
+      "id": "soybean_meal",
+      "name": "Soya Küspesi",
+      "aciklama": "Soya fasulyesi küspesi %44 ham protein — birincil bitkisel protein kaynağı",
+      "cost_per_kg": 22.0,
+      "nutrients": {
+        "protein_pct": 44.0,
+        "energy_mj_per_kg": 13.5,
+        "fat_pct": 1.8,
+        "fiber_pct": 6.5,
+        "calcium_pct": 0.29,
+        "phosphorus_pct": 0.65
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.4
+    },
+    {
+      "id": "wheat_bran",
+      "name": "Buğday Kepeği",
+      "aciklama": "Buğday öğütme yan ürünü — lif ve fosfor kaynağı, düşük maliyetli dolgu",
+      "cost_per_kg": 6.8,
+      "nutrients": {
+        "protein_pct": 15.5,
+        "energy_mj_per_kg": 11.5,
+        "fat_pct": 4.2,
+        "fiber_pct": 10.0,
+        "calcium_pct": 0.12,
+        "phosphorus_pct": 1.1
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.3
+    },
+    {
+      "id": "fish_meal",
+      "name": "Balık Unu",
+      "aciklama": "Peru balık unu %65 ham protein — yüksek kaliteli hayvansal protein ve omega-3 kaynağı",
+      "cost_per_kg": 65.0,
+      "nutrients": {
+        "protein_pct": 65.0,
+        "energy_mj_per_kg": 14.5,
+        "fat_pct": 10.0,
+        "fiber_pct": 0.5,
+        "calcium_pct": 4.5,
+        "phosphorus_pct": 2.8
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.1
+    },
+    {
+      "id": "sunflower_oil",
+      "name": "Ayçiçek Yağı",
+      "aciklama": "Rafine ayçiçek yağı — yüksek yoğunluklu enerji takviyesi, linoleik asit (%68) kaynağı",
+      "cost_per_kg": 38.0,
+      "nutrients": {
+        "protein_pct": 0.0,
+        "energy_mj_per_kg": 36.0,
+        "fat_pct": 99.9,
+        "fiber_pct": 0.0,
+        "calcium_pct": 0.0,
+        "phosphorus_pct": 0.0
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.05
+    },
+    {
+      "id": "limestone",
+      "name": "Kireçtaşı",
+      "aciklama": "Öğütülmüş kireçtaşı (CaCO₃) — ana kalsiyum kaynağı, yumurta kabuğu için zorunlu",
+      "cost_per_kg": 1.5,
+      "nutrients": {
+        "protein_pct": 0.0,
+        "energy_mj_per_kg": 0.0,
+        "fat_pct": 0.0,
+        "fiber_pct": 0.0,
+        "calcium_pct": 38.0,
+        "phosphorus_pct": 0.02
+      },
+      "min_inclusion": 0.0,
+      "max_inclusion": 0.12
+    }
+  ]
+}

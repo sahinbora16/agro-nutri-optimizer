@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Dağıtım
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Ortam değişkenleri
+.env
+.env.*
+
+# Test çıktıları
+.pytest_cache/
+htmlcov/
+.coverage
